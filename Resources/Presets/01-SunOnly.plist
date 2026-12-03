@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>bodies</key>
+	<array>
+		<dict>
+			<key>color</key>
+			<array>
+				<real>1.0</real>
+				<real>0.85</real>
+				<real>0.4</real>
+			</array>
+			<key>fixed</key>
+			<true/>
+			<key>mass</key>
+			<real>14000.0</real>
+			<key>material</key>
+			<string>star</string>
+			<key>name</key>
+			<string>Sun</string>
+			<key>radius</key>
+			<real>22.0</real>
+			<key>vx</key>
+			<real>0.0</real>
+			<key>vy</key>
+			<real>0.0</real>
+			<key>x</key>
+			<real>0.0</real>
+			<key>y</key>
+			<real>0.0</real>
+		</dict>
+	</array>
+	<key>center</key>
+	<integer>0</integer>
+	<key>name</key>
+	<string>Sun only</string>
+</dict>
+</plist>

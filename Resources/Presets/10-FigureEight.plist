@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>bodies</key>
+	<array>
+		<dict>
+			<key>color</key>
+			<array>
+				<real>1.0</real>
+				<real>0.85</real>
+				<real>0.4</real>
+			</array>
+			<key>mass</key>
+			<real>1500.0</real>
+			<key>material</key>
+			<string>star</string>
+			<key>name</key>
+			<string>Figure 1</string>
+			<key>radius</key>
+			<integer>6</integer>
+			<key>vx</key>
+			<real>14.7427</real>
+			<key>vy</key>
+			<real>13.6726</real>
+			<key>x</key>
+			<real>-145.5007</real>
+			<key>y</key>
+			<real>36.4631</real>
+		</dict>
+		<dict>
+			<key>color</key>
+			<array>
+				<real>1.0</real>
+				<real>0.85</real>
+				<real>0.4</real>
+			</array>
+			<key>mass</key>
+			<real>1500.0</real>
+			<key>material</key>
+			<string>star</string>
+			<key>name</key>
+			<string>Figure 2</string>
+			<key>radius</key>
+			<integer>6</integer>
+			<key>vx</key>
+			<real>14.7427</real>
+			<key>vy</key>
+			<real>13.6726</real>
+			<key>x</key>
+			<real>145.5007</real>
+			<key>y</key>
+			<real>-36.4631</real>
+		</dict>
+		<dict>
+			<key>color</key>
+			<array>
+				<real>1.0</real>
+				<real>0.85</real>
+				<real>0.4</real>
+			</array>
+			<key>mass</key>
+			<real>1500.0</real>
+			<key>material</key>
+			<string>star</string>
+			<key>name</key>
+			<string>Figure 3</string>
+			<key>radius</key>
+			<integer>6</integer>
+			<key>vx</key>
+			<real>-29.4853</real>
+			<key>vy</key>
+			<real>-27.3452</real>
+			<key>x</key>
+			<real>0.0</real>
+			<key>y</key>
+			<real>0.0</real>
+		</dict>
+	</array>
+	<key>name</key>
+	<string>Figure eight</string>
+</dict>
+</plist>

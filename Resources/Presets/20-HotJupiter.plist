@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>bodies</key>
+	<array>
+		<dict>
+			<key>color</key>
+			<array>
+				<real>1.0</real>
+				<real>0.85</real>
+				<real>0.4</real>
+			</array>
+			<key>fixed</key>
+			<true/>
+			<key>mass</key>
+			<integer>14000</integer>
+			<key>material</key>
+			<string>sun</string>
+			<key>name</key>
+			<string>Sun</string>
+			<key>radius</key>
+			<integer>22</integer>
+			<key>vx</key>
+			<integer>0</integer>
+			<key>vy</key>
+			<integer>0</integer>
+			<key>x</key>
+			<integer>0</integer>
+			<key>y</key>
+			<integer>0</integer>
+		</dict>
+		<dict>
+			<key>color</key>
+			<array>
+				<real>0.9</real>
+				<real>0.6</real>
+				<real>0.35</real>
+			</array>
+			<key>mass</key>
+			<integer>300</integer>
+			<key>material</key>
+			<string>gas</string>
+			<key>name</key>
+			<string>Hot Jupiter</string>
+			<key>radius</key>
+			<integer>12</integer>
+			<key>vx</key>
+			<real>0.0</real>
+			<key>vy</key>
+			<real>-186.7329</real>
+			<key>x</key>
+			<real>40.0</real>
+			<key>y</key>
+			<real>0.0</real>
+		</dict>
+		<dict>
+			<key>color</key>
+			<array>
+				<real>0.6</real>
+				<real>0.65</real>
+				<real>0.9</real>
+			</array>
+			<key>mass</key>
+			<integer>20</integer>
+			<key>material</key>
+			<string>rock</string>
+			<key>name</key>
+			<string>Outer rock</string>
+			<key>radius</key>
+			<integer>5</integer>
+			<key>vx</key>
+			<real>66.6887</real>
+			<key>vy</key>
+			<real>-33.9424</real>
+			<key>x</key>
+			<real>113.399</real>
+			<key>y</key>
+			<real>222.8018</real>
+		</dict>
+	</array>
+	<key>center</key>
+	<integer>0</integer>
+	<key>name</key>
+	<string>Hot Jupiter</string>
+</dict>
+</plist>
